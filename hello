@@ -1,0 +1,5 @@
+def greet():
+    print("👋 Hello, GitHub! My first commit is live.")
+
+if __name__ == "__main__":
+    greet()
